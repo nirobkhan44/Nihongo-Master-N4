@@ -43,13 +43,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .hero{position:relative;overflow:hidden;border-radius:24px;padding:20px;margin-bottom:18px;background:radial-gradient(circle at 100% 0,rgba(245,158,139,.38),transparent 55%),radial-gradient(circle at 0 100%,rgba(143,176,120,.26),transparent 55%),var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);animation:slideUp .4s var(--ease)}
 .hero .eyebrow{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:var(--r-pill);background:var(--raise);border:1px solid var(--border);color:var(--soft);margin-bottom:8px}
 .hero h2{font-size:24px;line-height:1.25;margin-bottom:4px}.hero .sub{font-size:15px;color:var(--soft);margin-bottom:14px}
-.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .hstat{background:var(--raise);border:1px solid var(--border);border-radius:14px;padding:10px 6px;text-align:center}
 .hstat .n{font-size:22px;font-weight:800;background:var(--bgrad);-webkit-background-clip:text;background-clip:text;color:transparent}.hstat .l{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 
 /* sections & modules */
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;margin:18px 2px 10px}.sec-head h3{font-size:16px;font-weight:700}.sec-head .meta{font-size:12px;color:var(--mute)}
-.modules{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.modules{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .mod{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:14px;text-align:left;box-shadow:var(--shadow);transition:transform .2s var(--ease),border-color .2s;display:block;width:100%}
 .mod:active{transform:scale(.97)}@media(hover:hover){.mod:hover{border-color:var(--border2);transform:translateY(-2px)}}
 .mod-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
@@ -62,12 +62,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .chip-row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.chip-row::-webkit-scrollbar{display:none}
 .chip{flex:none;padding:7px 14px;border-radius:var(--r-pill);background:var(--raise);border:1px solid var(--border);font-size:14px;color:var(--soft);transition:all .2s var(--ease)}
 .chip.on{background:var(--bgrad);color:#fff;border-color:transparent;font-weight:600}
-.lesson-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:14px}
+.lesson-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:14px}
 .lesson-chip{padding:8px 0;border-radius:var(--r-pill);background:var(--raise);border:1px solid var(--border);font-size:14px;text-align:center;color:var(--soft);transition:all .2s var(--ease)}
 .lesson-chip.on{background:var(--bgrad);color:#fff;border-color:transparent;font-weight:600}
 
 /* kanji grid */
-.kanji-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.kanji-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .kanji-tile{aspect-ratio:1;display:grid;place-items:center;font-size:29.5px;font-weight:700;border-radius:16px;background:var(--surface);border:1px solid var(--border);font-family:'Noto Sans JP',system-ui,sans-serif;content-visibility:auto;contain-intrinsic-size:auto 60px;transition:transform .2s var(--ease),border-color .2s}
 .kanji-tile:active{transform:scale(.93)}@media(hover:hover){.kanji-tile:hover{border-color:var(--brand)}}
 
@@ -84,7 +84,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .fc-card{position:relative;height:280px;transform-style:preserve-3d;transition:transform .3s var(--ease)}.fc-card.flip{transform:rotateY(180deg)}
 .fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center}
 .fc-face.back{transform:rotateY(180deg)}
-.leitner-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}.leitner-row button{padding:12px 0;border-radius:16px;font-size:15px;font-weight:600;border:1px solid var(--border);background:var(--raise);transition:transform .2s var(--ease)}.leitner-row button:active{transform:scale(.95)}
+.leitner-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}.leitner-row button{padding:12px 0;border-radius:16px;font-size:15px;font-weight:600;border:1px solid var(--border);background:var(--raise);transition:transform .2s var(--ease)}.leitner-row button:active{transform:scale(.95)}
 .lb-1{color:var(--rose)}.lb-3{color:var(--amber)}.lb-5{color:var(--mint)}
 
 /* quiz */
@@ -138,6 +138,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .wj ruby rt,.v-big ruby rt{font-size:.42em;color:var(--brand);font-weight:500}
 .v-big{font-size:40px;font-weight:800;color:var(--brand);margin-bottom:8px}.v-mean{font-size:19px;font-weight:600;text-align:center;margin:10px 0}
 .gformula{font-size:13px;color:var(--soft)}.gh{font-size:13px;font-weight:700;color:var(--amber);margin:10px 0 4px}.g-panel ul{padding-left:20px;font-size:14.5px;line-height:1.8}.gnote{background:var(--raise);border-left:3px solid var(--amber);border-radius:10px;padding:9px 12px;font-size:14px;margin-bottom:6px}
+.cmpcard{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:12px;margin-bottom:12px;box-shadow:var(--shadow)}
+.cmp-pair{display:flex;gap:8px;align-items:stretch}.cmp-box{flex:1;text-align:center;background:var(--raise);border:1px solid var(--border);border-radius:14px;padding:10px 4px}.cmp-k{font-size:56px;font-weight:800;line-height:1.1;color:var(--brand)}.cmp-vs{align-self:center;font-size:11px;font-weight:700;color:var(--amber)}
+.wrow{position:relative;justify-content:center;text-align:center;padding:12px 46px}.wrow>div{flex:1;text-align:center}.wrow .speak-mini{position:absolute;right:10px;top:50%;transform:translateY(-50%)}
+/* FIX-OVERFLOW */.sel-k{display:flex;gap:8px;flex-wrap:wrap}html,body{overflow-x:hidden;max-width:100%}.app{min-width:0}.kanji-tile{min-width:0;overflow:hidden}.kanji-tile.long{font-size:17px;letter-spacing:-.03em}.fc-face{overflow:auto}.card .grow,.pill,.wrow>div{min-width:0;overflow-wrap:anywhere}
 </style>
 </head>
 <body data-theme="light">
@@ -270,7 +274,7 @@ function closePanels(host,cls){const o=host.querySelector('.'+cls);if(o)o.remove
 function renderVocab(){
   const el=document.getElementById('s-vocab');if(!el)return;
   const all=VOCAB.map(function(v,i){return [v,i]}).filter(function(p){return p[0].lesson===ST.vl});
-  const list=all.slice(0,60);
+  const list=all;
   el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>📚 শব্দভাণ্ডার</h3><span class="meta">লেসন '+ST.vl+' · '+all.length+' শব্দ</span></div>'+lessonChips(26,50,ST.vl,'setVocabLesson')
   +'<div id="vList">'+(list.length?list.map(function(p,n){const v=p[0],i=p[1],kj=v.kanji&&v.kanji!==v.japanese;return '<div class="card anim vcard" style="--i:'+Math.min(n,20)+'" data-i="'+i+'" onclick="toggleVocab(this)"><div class="grow"><div class="jp">'+esc(kj?v.kanji:v.japanese)+'</div><div class="meta-line">'+(kj?esc(v.japanese)+' · ':'')+esc(v.romaji)+'</div><div class="bn">'+esc(v.banglaMeaning)+'</div></div><span class="chev">⌄</span></div>'}).join(''):'<div class="empty-msg">এই লেসনে শব্দ নেই</div>')+'</div>';
 }
@@ -288,11 +292,18 @@ function toggleVocab(el){
   el.classList.add('sel');el.after(p);
   setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'})},60);
 }
+const KCMP=[["待","持","বাম অংশ 彳 (চলা/অপেক্ষা) → 待つ = অপেক্ষা করা; বাম অংশ 扌 (হাত) → 持つ = ধরা/বহন করা। ডানের 寺 একই।"],["貸","借","貸す = ধার দেওয়া (代 অংশ); 借りる = ধার নেওয়া (昔 অংশ)। দুটোতেই 貝 আছে।"],["池","地","池 = 氵(জল) + 也 → পুকুর; 地 = 土(মাটি) + 也 → ভূমি।"],["林","森","林 = ২টি 木 (জঙ্গল); 森 = ৩টি 木 (ঘন বন)।"],["近","遠","দুটোতেই しんにょう। 近 = 斤 (কাছে); 遠 = 袁 (দূরে, জটিল গঠন)।"],["運","動","運 = しんにょう + 軍 (বহন/ভাগ্য); 動 = 重 + 力 (নড়া/কাজ)।"],["明","暗","明 = 日 + 月 (আলো); 暗 = 日 + 音 (অন্ধকার)।"],["洋","洗","দুটোতেই 氵; 洋 = 羊 (সমুদ্র/পশ্চিমি); 洗 = 先 (ধোয়া)।"],["家","屋","家 = 宀 + 豕 (ঘর/পরিবার); 屋 = 尸 + 至 (ছাদওয়ালা দালান/দোকান)।"],["族","旅","দুটোতেই 方 অংশ; 族 = 矢 (পরিবার/গোত্র); 旅 = 𠂉 (ভ্রমণ)।"],["開","閉","দুটোতেই 門; 開 = 開く/開ける (খোলা); 閉 = 閉じる/閉める (বন্ধ)।"],["作","使","দুটোতেই イ (মানুষ); 作 = 乍 (তৈরি করা); 使 = 吏 (ব্যবহার করা)।"],["弱","強","弱 = দুর্বল (弓 + ফোঁটা); 強 = শক্তিশালী (弓 + 虫)।"],["重","軽","重 = ভারী; 軽 = 車 + 圣 = হালকা। অর্থ বিপরীত।"]];
+function renderKanjiCmp(el){
+  const f=function(c){return KANJI.find(function(k){return k.kanji===c})||{on:'—',kun:'—',bn:''}};
+  el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>🔍 সিমিলার কাঞ্জি তুলনা</h3><span class="meta">'+KCMP.length+' জোড়া</span></div><div class="chip-row"><button class="chip" onclick="ST.kc=0;renderKanji()">← কাঞ্জি তালিকা</button></div>'
+  +KCMP.map(function(c,n){return '<div class="cmpcard anim" style="--i:'+Math.min(n,14)+'"><div class="cmp-pair">'+[c[0],c[1]].map(function(k){const x=f(k);return '<div class="cmp-box"><div class="cmp-k jp">'+esc(k)+'</div><div class="meta-line jp">オン '+esc(x.on)+'</div><div class="meta-line jp">くん '+esc(x.kun)+'</div><div class="bn" style="font-size:14px">'+esc(x.bn)+'</div></div>'}).join('<div class="cmp-vs">VS</div>')+'</div><div class="gnote" style="margin:10px 0 0">'+esc(c[2])+'</div></div>'}).join('');
+}
 function renderKanji(){
   const el=document.getElementById('s-kanji');if(!el)return;
+  if(ST.kc){renderKanjiCmp(el);return}
   const sets=[1,2,3,4],list=KANJI.map(function(k,i){return [k,i]}).filter(function(p){return p[0].set===ST.ks});
-  el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>漢 কাঞ্জি</h3><span class="meta">'+((ST.ks-1)*50+1)+'–'+(ST.ks*50)+' · ট্যাপ করে দেখো</span></div><div class="chip-row">'+sets.map(function(s){return '<button class="chip'+(s===ST.ks?' on':'')+'" onclick="setKanjiSet('+s+')">'+((s-1)*50+1)+'–'+(s*50)+'</button>'}).join('')+'</div>'
-  +(list.length?'<div class="kanji-grid" id="kjGrid">'+list.map(function(p,n){return '<button class="kanji-tile anim" style="--i:'+Math.min(n,30)+'" data-i="'+p[1]+'" onclick="toggleKanjiTile(this)">'+esc(p[0].kanji)+'</button>'}).join('')+'</div>':'<div class="empty-msg">কাঞ্জি নেই</div>');
+  el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>漢 কাঞ্জি</h3><span class="meta">'+((ST.ks-1)*50+1)+'–'+(ST.ks*50)+' · ট্যাপ করে দেখো</span></div><div class="chip-row">'+sets.map(function(s){return '<button class="chip'+(s===ST.ks?' on':'')+'" onclick="setKanjiSet('+s+')">'+((s-1)*50+1)+'–'+(s*50)+'</button>'}).join('')+'<button class="chip" onclick="ST.kc=1;renderKanji()">🔍 সিমিলার কাঞ্জি</button></div>'
+  +(list.length?'<div class="kanji-grid" id="kjGrid">'+list.map(function(p,n){return '<button class="kanji-tile anim'+(p[0].kanji.length>1?' long':'')+'" style="--i:'+Math.min(n,30)+'" data-i="'+p[1]+'" onclick="toggleKanjiTile(this)">'+esc(p[0].kanji)+'</button>'}).join('')+'</div>':'<div class="empty-msg">কাঞ্জি নেই</div>');
 }
 function toggleKanjiTile(el){
   vib();const grid=document.getElementById('kjGrid');if(!grid)return;
@@ -334,45 +345,76 @@ const RENDER={'s-home':renderHome,'s-vocab':renderVocab,'s-kanji':renderKanji,'s
 renderHome();
 // ===== PART 3: FLASHCARDS / QUIZ / SEARCH =====
 const LB=(function(){try{return JSON.parse(localStorage.getItem('jm_lb')||'{}')}catch(e){return {}}})();
-const FC={kind:'all',pos:0,flip:false,ord:[]};
-function shuffleArr(a){const r=a.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=r[i];r[i]=r[j];r[j]=t}return r}
-function fcBuild(){const p=[];
-  if(FC.kind==='all'||FC.kind==='v')VOCAB.forEach(function(x,i){p.push(['v',i])});
-  if(FC.kind==='all'||FC.kind==='k')KANJI.forEach(function(x,i){p.push(['k',i])});
-  if(FC.kind==='all'||FC.kind==='g')GRAMMAR.forEach(function(x,i){p.push(['g',i])});
-  FC.ord=p;FC.pos=0;FC.flip=false}
 function fcItem(it){
+  if(it[0]==='w'){const k=KANJI[it[1]],w=k.words[it[2]];return {key:'w'+k.id+'_'+it[2],say:w[1],front:'<div class="jp" style="font-size:40px;font-weight:700;color:var(--brand)">'+esc(w[0])+'</div><div class="meta-line" style="margin-top:8px">জোড়া শব্দ · '+esc(k.kanji)+'</div>',back:'<div class="jp" style="font-size:24px">'+esc(w[1])+'</div><div style="font-size:20px;margin-top:10px">'+esc(w[2])+'</div>'}}
   if(it[0]==='v'){const v=VOCAB[it[1]],kj=v.kanji&&v.kanji!==v.japanese;return {key:'v'+v.id,say:v.japanese,front:'<div class="jp" style="font-size:44px;font-weight:700;color:var(--brand)">'+esc(kj?v.kanji:v.japanese)+'</div><div class="meta-line" style="margin-top:8px">লেসন '+v.lesson+'</div>',back:'<div class="jp" style="font-size:24px">'+esc(v.japanese)+'</div><div class="meta-line">'+esc(v.romaji)+' · '+esc(v.banglaPron)+'</div><div style="font-size:22px;margin-top:10px">'+esc(v.banglaMeaning)+'</div>'}}
   if(it[0]==='k'){const k=KANJI[it[1]];return {key:'k'+k.id,say:(k.words[0]||['',k.kanji])[1],front:'<div class="kj-big" style="font-size:96px">'+esc(k.kanji)+'</div>',back:'<div class="kj-row" style="width:100%"><b>オン</b><span class="jp">'+esc(k.on)+'</span></div><div class="kj-row" style="width:100%"><b>くん</b><span class="jp">'+esc(k.kun)+'</span></div><div style="font-size:21px;margin-top:10px">'+esc(k.bn)+'</div>'}}
   const g=GRAMMAR[it[1]];return {key:'g'+g.id,say:g.example.split(' — ')[0],front:'<div class="jp" style="font-size:24px;font-weight:700;color:var(--brand)">'+esc(g.title)+'</div><div class="meta-line" style="margin-top:8px">'+(g.lesson?'Lesson '+g.lesson:'পার্টিকেল')+'</div>',back:'<div class="jp" style="font-size:16.5px;font-weight:700">'+esc(g.formula)+'</div><div style="font-size:16.5px;margin-top:10px">'+esc(g.meaning)+'</div>'}}
-function setFcKind(k){FC.kind=k;fcBuild();renderFlash()}
-function fcFlip(){FC.flip=!FC.flip;const c=document.getElementById('fcCard');if(c)c.classList.toggle('flip',FC.flip)}
-function fcMove(d){if(!FC.ord.length)return;FC.pos=(FC.pos+d+FC.ord.length)%FC.ord.length;FC.flip=false;renderFlash()}
-function fcShuffle(){FC.ord=shuffleArr(FC.ord);FC.pos=0;FC.flip=false;renderFlash()}
-function fcRate(b){const it=FC.ord[FC.pos];if(!it)return;const f=fcItem(it);LB[f.key]=b;try{localStorage.setItem('jm_lb',JSON.stringify(LB))}catch(e){}fcMove(1)}
-function fcSay(){const it=FC.ord[FC.pos];if(it)speakJP(fcItem(it).say)}
+function shuffleArr(a){const r=a.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=r[i];r[i]=r[j];r[j]=t}return r}
+const SEL={v:[],k:[],g:[]};
+const FS={t:'v',single:true,comp:true,shuf:false,stage:'setup',ord:[],pos:0,flip:false,r:{}};
+function selToggle(t,val,fn){const a=SEL[t],i=a.indexOf(val);if(i<0)a.push(val);else a.splice(i,1);window[fn]()}
+function selClear(t,fn){SEL[t]=[];window[fn]()}
+function selUI(t,fn){
+  let it;
+  if(t==='v')it=Array.from({length:25},function(_,i){return [26+i,String(26+i)]});
+  else if(t==='k')it=[[1,'১–৫০'],[2,'৫১–১০০'],[3,'১০১–১৫০'],[4,'১৫১–২০০']];
+  else it=Array.from({length:25},function(_,i){return [26+i,'L'+(26+i)]}).concat([[0,'পার্টিকেল']]);
+  const lbl=t==='v'?'লেসন বাছাই':(t==='k'?'কাঞ্জি সেট':'লেসন বাছাই');
+  return '<p class="meta-line" style="margin:10px 0 6px">'+lbl+' · '+(SEL[t].length?SEL[t].length+'টি বাছাই করা':'সব')+' (একাধিক বাছা যাবে)</p><div class="chip-row"><button class="chip'+(SEL[t].length?'':' on')+'" onclick="selClear(\''+t+'\',\''+fn+'\')">সব</button></div><div class="'+(t==='k'?'sel-k':'lesson-grid')+'">'
+  +it.map(function(x){return '<button class="'+(t==='k'?'chip':'lesson-chip')+(SEL[t].indexOf(x[0])>=0?' on':'')+'" onclick="selToggle(\''+t+'\','+x[0]+',\''+fn+'\')">'+x[1]+'</button>'}).join('')+'</div>';
+}
+function fsDeck(shuf){
+  const o=[];
+  if(FS.t==='v')VOCAB.forEach(function(x,i){if(!SEL.v.length||SEL.v.indexOf(x.lesson)>=0)o.push(['v',i])});
+  else if(FS.t==='g')GRAMMAR.forEach(function(x,i){if(!SEL.g.length||SEL.g.indexOf(x.lesson)>=0)o.push(['g',i])});
+  else{const seen={};KANJI.forEach(function(k,i){if(SEL.k.length&&SEL.k.indexOf(k.set)<0)return;if(FS.single)o.push(['k',i]);if(FS.comp)k.words.forEach(function(w,j){const key=w[0]+'|'+w[1];if(seen[key])return;seen[key]=1;o.push(['w',i,j])})})}
+  return shuf?shuffleArr(o):o;
+}
+function fsSet(k,v){FS[k]=v;renderFlash()}
+function fsStart(){const d=fsDeck(FS.shuf);if(!d.length)return;FS.ord=d;FS.pos=0;FS.flip=false;FS.r={};FS.stage='play';renderFlash()}
+function fcFlip(){FS.flip=!FS.flip;const c=document.getElementById('fcCard');if(c)c.classList.toggle('flip',FS.flip)}
+function fcMove(d){if(!FS.ord.length)return;FS.pos=(FS.pos+d+FS.ord.length)%FS.ord.length;FS.flip=false;renderFlash()}
+function fcShuffle(){FS.ord=shuffleArr(FS.ord);FS.pos=0;FS.flip=false;renderFlash()}
+function fcRate(b){const it=FS.ord[FS.pos];if(!it)return;const f=fcItem(it);LB[f.key]=b;FS.r[f.key]=b;try{localStorage.setItem('jm_lb',JSON.stringify(LB))}catch(e){}
+  if(FS.pos>=FS.ord.length-1){FS.stage='done';renderFlash()}else fcMove(1)}
+function fcSay(){const it=FS.ord[FS.pos];if(it)speakJP(fcItem(it).say)}
+function fsRetry(){const w=FS.ord.filter(function(it){const k=fcItem(it).key;return !FS.r[k]||FS.r[k]<5});if(!w.length)return;FS.ord=shuffleArr(w);FS.pos=0;FS.flip=false;FS.r={};FS.stage='play';renderFlash()}
 function renderFlash(){
   const el=document.getElementById('s-flashcards');if(!el)return;
-  if(!FC.ord.length)fcBuild();
-  const kinds=[['all','সব'],['v','শব্দ'],['k','কাঞ্জি'],['g','গ্রামার']];
-  let h='<div class="sec-head" style="margin-top:0"><h3>🎴 ফ্ল্যাশকার্ড</h3><span class="meta">'+(FC.ord.length?(FC.pos+1)+' / '+FC.ord.length:'0')+'</span></div><div class="chip-row">'+kinds.map(function(k){return '<button class="chip'+(FC.kind===k[0]?' on':'')+'" onclick="setFcKind(\''+k[0]+'\')">'+k[1]+'</button>'}).join('')+'</div>';
-  if(!FC.ord.length){el.innerHTML=h+'<div class="empty-msg">কোনো কার্ড নেই</div>';return}
-  const f=fcItem(FC.ord[FC.pos]),box=LB[f.key];
-  h+='<div class="fc-stage" onclick="fcFlip()"><div class="fc-card'+(FC.flip?' flip':'')+'" id="fcCard"><div class="fc-face">'+f.front+'<div class="meta-line" style="position:absolute;bottom:14px">ট্যাপ করে ঘুরাও</div></div><div class="fc-face back">'+f.back+'</div></div></div>'
+  const tp=[['v','📚 শব্দ'],['k','漢 কাঞ্জি'],['g','📐 গ্রামার']];
+  if(FS.stage==='setup'){
+    const n=fsDeck(false).length;
+    el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>🎴 ফ্ল্যাশকার্ড</h3><span class="meta">ডেক বানাও</span></div><div class="chip-row">'+tp.map(function(x){return '<button class="chip'+(FS.t===x[0]?' on':'')+'" onclick="fsSet(\'t\',\''+x[0]+'\')">'+x[1]+'</button>'}).join('')+'</div>'
+    +selUI(FS.t,'renderFlash')
+    +(FS.t==='k'?'<p class="meta-line" style="margin:12px 0 6px">কার্ডের ধরন</p><div class="chip-row"><button class="chip'+(FS.single?' on':'')+'" onclick="fsSet(\'single\','+(!FS.single)+')">একক কাঞ্জি</button><button class="chip'+(FS.comp?' on':'')+'" onclick="fsSet(\'comp\','+(!FS.comp)+')">জোড়া শব্দ</button></div>':'')
+    +'<div class="chip-row" style="margin-top:8px"><button class="chip'+(FS.shuf?' on':'')+'" onclick="fsSet(\'shuf\','+(!FS.shuf)+')">🔀 শাফল</button></div>'
+    +'<button class="btn-mini" style="width:100%;margin-top:12px'+(n?'':';opacity:.4')+'" onclick="fsStart()">▶ শুরু করো ('+n+' কার্ড)</button>'
+    +(FS.t==='k'?'<p class="meta-line" style="margin-top:8px">শাফল বন্ধ থাকলে একটি কাঞ্জির পরেই তার জোড়া শব্দগুলো আসবে।</p>':'');
+    return}
+  if(FS.stage==='done'){
+    const c={1:0,3:0,5:0};FS.ord.forEach(function(it){const r=FS.r[fcItem(it).key];if(r)c[r]++});
+    const weak=FS.ord.length-c[5],pct=Math.round(c[5]/FS.ord.length*100);
+    el.innerHTML='<div class="glass" style="padding:20px;text-align:center"><div class="kj-big" style="font-size:56px">'+pct+'%</div><p style="margin:4px 0 12px">রিভিশন শেষ — "জানি" '+c[5]+' / '+FS.ord.length+'</p><div class="leitner-row" style="margin-bottom:14px"><div class="pill"><small>L5 জানি</small><b style="color:var(--mint)">'+c[5]+'</b></div><div class="pill"><small>L3 মোটামুটি</small><b style="color:var(--amber)">'+c[3]+'</b></div><div class="pill"><small>L1 আবার</small><b style="color:var(--rose)">'+c[1]+'</b></div></div>'
+    +(weak?'<button class="btn-mini" onclick="fsRetry()">🔁 কঠিনগুলো আবার ('+weak+')</button> ':'<p style="margin-bottom:10px">দারুণ! সবগুলো জানা। 🎉</p>')+'<button class="chip" onclick="fsSet(\'stage\',\'setup\')">ডেক বদলাও</button></div>';
+    return}
+  const f=fcItem(FS.ord[FS.pos]),box=LB[f.key];
+  el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>🎴 ফ্ল্যাশকার্ড</h3><span class="meta">'+(FS.pos+1)+' / '+FS.ord.length+'</span></div><div style="height:6px;border-radius:6px;background:var(--raise);margin-bottom:12px;overflow:hidden"><div style="height:100%;width:'+((FS.pos+1)/FS.ord.length*100)+'%;background:var(--bgrad);transition:width .3s var(--ease)"></div></div>'
+  +'<div class="fc-stage" onclick="fcFlip()"><div class="fc-card'+(FS.flip?' flip':'')+'" id="fcCard"><div class="fc-face">'+f.front+'<div class="meta-line" style="position:absolute;bottom:14px">ট্যাপ করে ঘুরাও</div></div><div class="fc-face back">'+f.back+'</div></div></div>'
   +'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><span class="meta-line">'+(box?'Leitner বক্স: L'+box:'এখনও রেট করা হয়নি')+'</span><button class="speak-mini" onclick="fcSay()" aria-label="শুনুন">🔊</button></div>'
   +'<div class="leitner-row"><button class="lb-1" onclick="fcRate(1)">L1 · আবার</button><button class="lb-3" onclick="fcRate(3)">L3 · মোটামুটি</button><button class="lb-5" onclick="fcRate(5)">L5 · জানি</button></div>'
-  +'<div style="display:flex;gap:8px;justify-content:center"><button class="chip" onclick="fcMove(-1)">← আগের</button><button class="chip" onclick="fcShuffle()">🔀 শাফল</button><button class="chip" onclick="fcMove(1)">পরের →</button></div>';
-  el.innerHTML=h}
+  +'<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="chip" onclick="fcMove(-1)">← আগের</button><button class="chip" onclick="fcShuffle()">🔀 শাফল</button><button class="chip" onclick="fcMove(1)">পরের →</button><button class="chip" onclick="fsSet(\'stage\',\'setup\')">✕ ডেক</button></div>';
+}
 
 const QZ={cnt:10,scope:'vocab',qs:[],i:0,s:0,locked:false,sel:-1,stage:'setup'};
 function setQz(k,v){QZ[k]=v;renderQuiz()}
 function qzMake(){
-  let pool;
-  if(QZ.scope==='vocab')pool=VOCAB.map(function(v){return {q:(v.kanji&&v.kanji!==v.japanese?v.kanji:v.japanese),a:v.banglaMeaning,jp:true}});
-  else if(QZ.scope==='kanji')pool=KANJI.map(function(k){return {q:k.kanji,a:k.bn,jp:true}});
-  else pool=GRAMMAR.map(function(g){return {q:g.title,a:g.meaning,jp:true}});
+  const m={vocab:['v',VOCAB,function(v){return {q:(v.kanji&&v.kanji!==v.japanese?v.kanji:v.japanese),a:v.banglaMeaning,l:v.lesson}}],kanji:['k',KANJI,function(k){return {q:k.kanji,a:k.bn,l:k.set}}],grammar:['g',GRAMMAR,function(g){return {q:g.title,a:g.meaning,l:g.lesson}}]}[QZ.scope];
+  const all=m[1].map(m[2]),sel=SEL[m[0]];
+  let pool=all.filter(function(x){return !sel.length||sel.indexOf(x.l)>=0});
+  if(!pool.length)pool=all;
   const picks=shuffleArr(pool).slice(0,QZ.cnt);
-  return picks.map(function(p){const wrong=[];const sh=shuffleArr(pool);for(let i=0;i<sh.length&&wrong.length<3;i++){if(sh[i].a!==p.a&&wrong.indexOf(sh[i].a)<0)wrong.push(sh[i].a)}
+  return picks.map(function(p){const wrong=[];const sh=shuffleArr(all);for(let i=0;i<sh.length&&wrong.length<3;i++){if(sh[i].a!==p.a&&wrong.indexOf(sh[i].a)<0)wrong.push(sh[i].a)}
     return {q:p.q,a:p.a,o:shuffleArr([p.a].concat(wrong))}})}
 function qzStart(){QZ.qs=qzMake();QZ.i=0;QZ.s=0;QZ.locked=false;QZ.sel=-1;QZ.stage='play';renderQuiz()}
 function qzAns(n){if(QZ.locked)return;QZ.locked=true;QZ.sel=n;const q=QZ.qs[QZ.i];if(q.o[n]===q.a)QZ.s++;renderQuiz();setTimeout(function(){QZ.i++;QZ.locked=false;QZ.sel=-1;if(QZ.i>=QZ.qs.length)QZ.stage='result';renderQuiz()},750)}
@@ -380,7 +422,7 @@ function renderQuiz(){
   const el=document.getElementById('s-quiz');if(!el)return;
   if(QZ.stage==='setup'){
     const sc=[['vocab','শব্দ'],['kanji','কাঞ্জি'],['grammar','গ্রামার']];
-    el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>📝 কুইজ</h3><span class="meta">সেটআপ</span></div><div class="glass" style="padding:16px"><p class="meta-line" style="margin-bottom:6px">প্রশ্নের সংখ্যা</p><div class="chip-row">'+[5,10,15,20].map(function(n){return '<button class="chip'+(QZ.cnt===n?' on':'')+'" onclick="setQz(\'cnt\','+n+')">'+n+'</button>'}).join('')+'</div><p class="meta-line" style="margin:8px 0 6px">বিষয়</p><div class="chip-row">'+sc.map(function(s){return '<button class="chip'+(QZ.scope===s[0]?' on':'')+'" onclick="setQz(\'scope\',\''+s[0]+'\')">'+s[1]+'</button>'}).join('')+'</div><button class="btn-mini" style="margin-top:14px;width:100%" onclick="qzStart()">▶ শুরু করো</button></div>';return}
+    el.innerHTML='<div class="sec-head" style="margin-top:0"><h3>📝 কুইজ</h3><span class="meta">সেটআপ</span></div><div class="glass" style="padding:16px"><p class="meta-line" style="margin-bottom:6px">প্রশ্নের সংখ্যা</p><div class="chip-row">'+[5,10,15,20].map(function(n){return '<button class="chip'+(QZ.cnt===n?' on':'')+'" onclick="setQz(\'cnt\','+n+')">'+n+'</button>'}).join('')+'</div><p class="meta-line" style="margin:8px 0 6px">বিষয়</p><div class="chip-row">'+sc.map(function(s){return '<button class="chip'+(QZ.scope===s[0]?' on':'')+'" onclick="setQz(\'scope\',\''+s[0]+'\')">'+s[1]+'</button>'}).join('')+'</div>'+selUI(({vocab:'v',kanji:'k',grammar:'g'})[QZ.scope],'renderQuiz')+'<button class="btn-mini" style="margin-top:14px;width:100%" onclick="qzStart()">▶ শুরু করো</button></div>';return}
   if(QZ.stage==='result'){
     const p=Math.round(QZ.s/QZ.qs.length*100),fb=p>=90?'অসাধারণ! 🎉':p>=70?'খুব ভালো 👏':p>=50?'চলনসই, আরও চর্চা করো 💪':'আবার চেষ্টা করো 📚';
     el.innerHTML='<div class="glass" style="padding:24px;text-align:center"><div class="kj-big" style="font-size:64px">'+p+'%</div><p style="margin:6px 0">'+QZ.s+' / '+QZ.qs.length+' সঠিক</p><p class="meta-line" style="margin-bottom:16px">'+fb+'</p><button class="btn-mini" onclick="qzStart()">আবার খেলো</button> <button class="chip" onclick="setQz(\'stage\',\'setup\')">সেটআপ</button></div>';return}
